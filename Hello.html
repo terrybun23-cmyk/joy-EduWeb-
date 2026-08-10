@@ -1,0 +1,33 @@
+
+
+    <script>
+async function searchGoogle() {
+    const API_KEY = "AIzaSyCRL9nQi9V5kgvFNIzLpGMX-3QWa3x7E_Q";
+    const CX = "346a1a0ae5bf94dfe";
+    const query = document.getElementById("gcse-search").value;
+
+    const url = `https://www.googleapis.com/customsearch/v1?key=${API_KEY}&cx=${CX}&q=${encodeURIComponent(query)}`;
+
+    const response = await fetch(url);
+    const data = await response.json();
+
+    console.log(data);
+}
+  
+}
+</script>
+<script async src="https://cse.google.com/cse.js?cx=346a1a0ae5bf94dfe">
+</script>
+<div class="gcse-search"></div>
+<BR>
+  <BR>
+<iframe on
+    width="570"
+    height="315"
+    src="https://www.youtube.com/embed/VBON0Guvo3o"
+    title="YouTube video player"
+    frameborder="3"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture
+    fullscreen">
+</iframe>
+<iframe
